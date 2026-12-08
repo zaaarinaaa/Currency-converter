@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конвертер валют</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Конвертер валют</h1>
+<form id="form">
+<input id="amount" type="number" min="0" step="any" value="100" required>
+<select id="from"><option>USD</option><option>EUR</option><option>KGS</option><option>KZT</option><option>RUB</option><option>CNY</option><option>TRY</option><option>GBP</option></select>
+<select id="to"><option>USD</option><option>EUR</option><option selected>KGS</option><option>KZT</option><option>RUB</option><option>CNY</option><option>TRY</option><option>GBP</option></select>
+<button>Перевести</button>
+</form>
+<p id="status"></p>
+<p id="result" class="big"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
