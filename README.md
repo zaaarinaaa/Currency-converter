@@ -47,7 +47,7 @@ currency-app/
 
 ## Демо
 
-Сайт: https://zaaarinaaa.github.io/Currency-converter/
+Сайт: https://zaaarinaaa.github.io/Currency-converter/.
 
 ## Автор
 
