@@ -1,4 +1,4 @@
-# Конвертер валют
+# Currency-converter
 
 Веб-страница для перевода суммы из одной валюты в другую по актуальному курсу, включая сом (KGS).
 
@@ -43,12 +43,12 @@ currency-app/
 
 ## Адаптивность
 
-Страница подстраивается под телефон (ширина до 600 px). Макеты компьютерной и мобильной версий сделаны в Figma: https://www.figma.com/design/ktfrxb2rELeSn1j6j7eDYu/Untitled?node-id=0-1&p=f&t=ymJzjm10gwAoOdrj-0.
+Страница подстраивается под телефон (ширина до 600 px). Макеты компьютерной и мобильной версий сделаны в Figma: https://www.figma.com/design/ktfrxb2rELeSn1j6j7eDYu/Untitled?node-id=0-1&p=f&t=ymJzjm10gwAoOdrj-0
 
 ## Демо
 
-Сайт: https://zaaarinaaa.github.io/Currency-converter/.
+Сайт: https://zaaarinaaa.github.io/Currency-converter/
 
 ## Автор
 
-Зарина Разгуляева, группа SCA-25B, IT&Business College, Ala-Too International University
+Зарина Разгуляева, группа SCA-25B, IT&Business College, Ala-Too International University.
