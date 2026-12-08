@@ -43,12 +43,12 @@ currency-app/
 
 ## Адаптивность
 
-Страница подстраивается под телефон (ширина до 600 px). Макеты компьютерной и мобильной версий сделаны в Figma: [ссылка на макет].
+Страница подстраивается под телефон (ширина до 600 px). Макеты компьютерной и мобильной версий сделаны в Figma: https://www.figma.com/design/ktfrxb2rELeSn1j6j7eDYu/Untitled?node-id=0-1&p=f&t=ymJzjm10gwAoOdrj-0.
 
 ## Демо
 
-Сайт: [адрес опубликованного сайта]
+Сайт: https://zaaarinaaa.github.io/Currency-converter/
 
 ## Автор
 
-[Имя Фамилия], группа [Группа], Ala-Too International University
+Зарина Разгуляева, группа SCA-25B, IT&Business College, Ala-Too International University
