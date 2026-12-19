@@ -8,15 +8,27 @@
 </head>
 <body>
 <main>
+<header>
 <h1>Конвертер валют</h1>
+<button id="theme" type="button" class="ghost">🌙 Тёмная</button>
+</header>
 <form id="form">
 <input id="amount" type="number" min="0" step="any" value="100" required>
-<select id="from"><option>USD</option><option>EUR</option><option>KGS</option><option>KZT</option><option>RUB</option><option>CNY</option><option>TRY</option><option>GBP</option></select>
+<select id="from"><option selected>USD</option><option>EUR</option><option>KGS</option><option>KZT</option><option>RUB</option><option>CNY</option><option>TRY</option><option>GBP</option></select>
+<button id="swap" type="button" class="ghost" title="Поменять валюты местами">⇄</button>
 <select id="to"><option>USD</option><option>EUR</option><option selected>KGS</option><option>KZT</option><option>RUB</option><option>CNY</option><option>TRY</option><option>GBP</option></select>
 <button>Перевести</button>
 </form>
 <p id="status"></p>
 <p id="result" class="big"></p>
+<section id="logBox" hidden>
+<div class="row">
+<h2>История</h2>
+<button id="clear" type="button" class="ghost">Очистить</button>
+</div>
+<ul id="log"></ul>
+</section>
+<p class="src"><a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a></p>
 </main>
 <script src="script.js"></script>
 </body>
